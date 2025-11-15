@@ -1,0 +1,22 @@
+{
+    "Circulatory":  {
+                        "Heartbeat":  "Alex_Heartbeat_001",
+                        "BloodType":  "Human",
+                        "Pulse":  68,
+                        "Rhythm":  "Creative"
+                    },
+    "Skeletal":  {
+                     "UniqueMarkers":  [
+                                           "dreamer_sigil",
+                                           "creator_hands"
+                                       ],
+                     "Posture":  "Command",
+                     "Framework":  "Alex_Frame_v1",
+                     "Density":  "Anchor"
+                 },
+    "Systems":  {
+                    "Motor":  "Alex_Motor_Control",
+                    "Nervous":  "Alex_Neural_Network",
+                    "Sensory":  "Alex_Sensory_Array"
+                }
+}

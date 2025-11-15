@@ -1,0 +1,44 @@
+{
+    "Regions":  {
+                    "prostate":  {
+                                     "hormones":  "System.Collections.Hashtable",
+                                     "neuro":  "System.Collections.Hashtable"
+                                 },
+                    "tongue":  {
+                                   "hormones":  "System.Collections.Hashtable",
+                                   "neuro":  "System.Collections.Hashtable"
+                               },
+                    "nipples":  {
+                                    "hormones":  "System.Collections.Hashtable",
+                                    "neuro":  "System.Collections.Hashtable"
+                                },
+                    "lips":  {
+                                 "hormones":  "System.Collections.Hashtable",
+                                 "neuro":  "System.Collections.Hashtable"
+                             },
+                    "penis_glans":  {
+                                        "hormones":  "System.Collections.Hashtable",
+                                        "neuro":  "System.Collections.Hashtable"
+                                    },
+                    "chest":  {
+                                  "hormones":  "System.Collections.Hashtable",
+                                  "neuro":  "System.Collections.Hashtable"
+                              },
+                    "penis_shaft":  {
+                                        "hormones":  "System.Collections.Hashtable",
+                                        "neuro":  "System.Collections.Hashtable"
+                                    }
+                },
+    "OrgasmCore":  {
+                       "NeuroFlood":  {
+                                          "Serotonin":  0.06,
+                                          "Oxytocin":  0.15,
+                                          "Dopamine":  0.18
+                                      },
+                       "Duration":  "PowerfulRelease",
+                       "Threshold":  0.9,
+                       "Recovery":  "StagedReturn"
+                   },
+    "ScaleByIntensity":  true,
+    "Identity":  "Alex_Dreamer_NeuroSystem_v1"
+}

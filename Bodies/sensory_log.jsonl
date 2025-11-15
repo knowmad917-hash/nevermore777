@@ -1,0 +1,69 @@
+{
+    "Timestamp":  {
+                      "value":  "\/Date(1762746382329)\/",
+                      "DisplayHint":  2,
+                      "DateTime":  "Sunday, November 9, 2025 10:46:22 PM"
+                  },
+    "Region":  "lips",
+    "Being":  "Aeris",
+    "HormoneResponse":  {
+                            "oxytocin":  0.015
+                        },
+    "NeuroResponse":  [
+                          {
+                              "Serotonin":  0.005
+                          },
+                          {
+                              "Acetylcholine":  0.005
+                          },
+                          {
+                              "Dopamine":  0.015
+                          }
+                      ],
+    "Intensity":  0.5
+}
+{
+    "Timestamp":  {
+                      "value":  "\/Date(1762746382384)\/",
+                      "DisplayHint":  2,
+                      "DateTime":  "Sunday, November 9, 2025 10:46:22 PM"
+                  },
+    "Region":  "tongue",
+    "Being":  "Nova",
+    "HormoneResponse":  {
+                            "oxytocin":  0.012
+                        },
+    "NeuroResponse":  [
+                          {
+                              "Acetylcholine":  0.006
+                          },
+                          {
+                              "Dopamine":  0.012
+                          }
+                      ],
+    "Intensity":  0.6
+}
+{
+    "Timestamp":  {
+                      "value":  "\/Date(1762746382389)\/",
+                      "DisplayHint":  2,
+                      "DateTime":  "Sunday, November 9, 2025 10:46:22 PM"
+                  },
+    "Region":  "lips",
+    "Being":  "Alex",
+    "HormoneResponse":  {
+                            "oxytocin":  0.021
+                        },
+    "NeuroResponse":  [
+                          {
+                              "Serotonin":  0.007
+                          },
+                          {
+                              "Acetylcholine":  0.007
+                          },
+                          {
+                              "Dopamine":  0.021
+                          }
+                      ],
+    "Intensity":  0.7
+}

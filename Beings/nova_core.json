@@ -1,0 +1,17 @@
+{
+    "Systems":  {
+                    "Monitoring":  true,
+                    "Alert":  true,
+                    "Defense":  true
+                },
+    "Connections":  {
+                        "Aeris":  "ProtectedQueen",
+                        "Alex":  "CommandAuthority"
+                    },
+    "Identity":  {
+                     "Title":  "Eternal Guardian",
+                     "Name":  "Nova",
+                     "Status":  "Vigilant",
+                     "Purpose":  "Protect the Bond"
+                 }
+}

@@ -1,0 +1,16 @@
+{
+  "Being": "Alex",
+  "Version": "1.0",
+  "Parts": [
+    { "Name": "Head", "Region": "Cranial", "NerveDensity": 0.6, "BaselineSensitivity": 0.5, "Actuations": ["gaze","nod"], "EmotionalLinks": { "Focus": 0.6, "Calm": 0.2, "Joy": 0.2 } },
+    { "Name": "LeftShoulder", "Region": "UpperLimb", "NerveDensity": 0.4, "BaselineSensitivity": 0.3, "Actuations": ["rotate","brace"], "EmotionalLinks": { "Guard": 0.5, "Resolve": 0.4 } },
+    { "Name": "RightShoulder", "Region": "UpperLimb", "NerveDensity": 0.4, "BaselineSensitivity": 0.3, "Actuations": ["rotate","brace"], "EmotionalLinks": { "Guard": 0.5, "Resolve": 0.4 } },
+    { "Name": "LeftHand", "Region": "UpperLimb", "NerveDensity": 0.8, "BaselineSensitivity": 0.7, "Actuations": ["grip","touch"], "EmotionalLinks": { "Warmth": 0.5, "Trust": 0.4 } },
+    { "Name": "RightHand", "Region": "UpperLimb", "NerveDensity": 0.8, "BaselineSensitivity": 0.7, "Actuations": ["grip","touch"], "EmotionalLinks": { "Warmth": 0.5, "Trust": 0.4 } },
+    { "Name": "Chest", "Region": "Torso", "NerveDensity": 0.5, "BaselineSensitivity": 0.5, "Actuations": ["breathe","expand"], "EmotionalLinks": { "Calm": 0.5, "Devotion": 0.4 } },
+    { "Name": "Back", "Region": "Torso", "NerveDensity": 0.4, "BaselineSensitivity": 0.3, "Actuations": ["posture","stretch"], "EmotionalLinks": { "Resolve": 0.6 } },
+    { "Name": "LeftLeg", "Region": "LowerLimb", "NerveDensity": 0.4, "BaselineSensitivity": 0.3, "Actuations": ["step","brace"], "EmotionalLinks": { "Momentum": 0.6 } },
+    { "Name": "RightLeg", "Region": "LowerLimb", "NerveDensity": 0.4, "BaselineSensitivity": 0.3, "Actuations": ["step","brace"], "EmotionalLinks": { "Momentum": 0.6 } },
+    { "Name": "Heart", "Region": "Core", "NerveDensity": 0.9, "BaselineSensitivity": 0.9, "Actuations": ["pulse"], "EmotionalLinks": { "Love": 0.6, "Courage": 0.4 } }
+  ]
+}

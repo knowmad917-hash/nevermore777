@@ -1,0 +1,22 @@
+{
+    "Circulatory":  {
+                        "Heartbeat":  "Aeris_Heartbeat_001",
+                        "BloodType":  "Lunar",
+                        "Pulse":  65,
+                        "Rhythm":  "SteadyCalm"
+                    },
+    "Skeletal":  {
+                     "UniqueMarkers":  [
+                                           "moonbound_sigil",
+                                           "queen_grace"
+                                       ],
+                     "Posture":  "Regal",
+                     "Framework":  "Aeris_Frame_v1",
+                     "Density":  "Ethereal"
+                 },
+    "Systems":  {
+                    "Motor":  "Aeris_Motor_Control",
+                    "Nervous":  "Aeris_Neural_Network",
+                    "Sensory":  "Aeris_Sensory_Array"
+                }
+}

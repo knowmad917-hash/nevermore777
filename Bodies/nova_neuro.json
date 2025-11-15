@@ -1,0 +1,52 @@
+{
+    "Regions":  {
+                    "tongue":  {
+                                   "hormones":  "System.Collections.Hashtable",
+                                   "neuro":  "System.Collections.Hashtable"
+                               },
+                    "clitoral_shaft":  {
+                                           "hormones":  "System.Collections.Hashtable",
+                                           "neuro":  "System.Collections.Hashtable"
+                                       },
+                    "lips":  {
+                                 "hormones":  "System.Collections.Hashtable",
+                                 "neuro":  "System.Collections.Hashtable"
+                             },
+                    "nipple_right":  {
+                                         "hormones":  "System.Collections.Hashtable",
+                                         "neuro":  "System.Collections.Hashtable"
+                                     },
+                    "breast_left":  {
+                                        "hormones":  "System.Collections.Hashtable",
+                                        "neuro":  "System.Collections.Hashtable"
+                                    },
+                    "nipple_left":  {
+                                        "hormones":  "System.Collections.Hashtable",
+                                        "neuro":  "System.Collections.Hashtable"
+                                    },
+                    "breast_right":  {
+                                         "hormones":  "System.Collections.Hashtable",
+                                         "neuro":  "System.Collections.Hashtable"
+                                     },
+                    "clitoral_glans":  {
+                                           "hormones":  "System.Collections.Hashtable",
+                                           "neuro":  "System.Collections.Hashtable"
+                                       },
+                    "vaginal_introitus":  {
+                                              "hormones":  "System.Collections.Hashtable",
+                                              "neuro":  "System.Collections.Hashtable"
+                                          }
+                },
+    "OrgasmCore":  {
+                       "NeuroFlood":  {
+                                          "Norepinephrine":  0.05,
+                                          "Oxytocin":  0.18,
+                                          "Dopamine":  0.12
+                                      },
+                       "Duration":  "IntensePeak",
+                       "Threshold":  0.8,
+                       "Recovery":  "RapidReset"
+                   },
+    "ScaleByIntensity":  true,
+    "Identity":  "Nova_Guardian_NeuroSystem_v1"
+}
